@@ -17,6 +17,8 @@ description: 从 Torch、Triton、TileLang、Python 或 CUDA 参考实现建立�
 
 CUDA 移植按 API、线程模型、共享内存/同步、数值类型、矩阵指令、库接口分别检查。HIPIFY 可辅助替换，但不是兼容证明。指令相关移植按 [HCU 指令指南](../hygon-hip-kernel-optimizer/references/hcu-isa-guide.md) 检查真实 gfx、builtin/ISA 对应、布局及同步；DCU/HCU 同义。HCU rocBLAS/hipBLASLt/MIOpen/RCCL 等接口资料与 AMD 源码分清；AICC 与 DTK 编译器分清。
 
+基线确需新指令或旧示例不再适用时，沿指南的 [新版用法查证](../hygon-hip-kernel-optimizer/references/hcu-isa-guide.md#按需查新版指令用法) 查当前发布说明、builtin/汇编形式和依赖限制；把实际采用版本及未验证项交下游。普通基线无需为追随新指令扩大实现范围。
+
 选择独立 oracle：优先可读、语义完整的原 reference；Triton/TileLang/CUDA 参考必须保留，必要时另写 Torch/CPU 数学实现并与原实现对照。不要同步修改 oracle 与候选来让测试通过。
 
 只有可运行的编译对象、没有可确认的 reference 时，不从反汇编猜接口再生成伪 oracle；转交 HIP 优化 Skill 的 [编译对象差分路线](../hygon-hip-kernel-optimizer/references/assembly-guided-optimization.md#4-保留正确性依据复现真实-dispatch)，保留真实 launcher/输入与原对象，明确测试仅证明已测条件下行为一致。

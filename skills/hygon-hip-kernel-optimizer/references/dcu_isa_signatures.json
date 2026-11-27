@@ -1,5 +1,5 @@
 {
-  "$note": "Heuristic instruction discovery only. Symbol/target/build identity and semantic mechanism require separate review; missing patterns are inconclusive.",
+  "$note": "Non-exhaustive heuristic instruction discovery, not a target capability matrix. For new forms, consult current target release notes via HCU-Knowledge and actual compiler output (hcu-isa-guide.md). Symbol/target/build identity, data hazards and semantic mechanism require separate review; missing patterns are inconclusive.",
   "$version": "2.1",
   "methods": {
     "compute.mmac_tensor_core": {

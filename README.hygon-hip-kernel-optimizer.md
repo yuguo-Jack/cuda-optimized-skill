@@ -23,7 +23,7 @@ hygon_tmp/                      # 不提交的采集、缓存、安装备份
 | 明确环境、正确性、测量及按需分析规则 | [共同契约](skills/hygon-hip-kernel-optimizer/references/hcu-workflow-contract.md)；各阶段只读有关章节 |
 | 选候选、处理失败、做工程验收 | [实验操作指南](skills/hygon-hip-kernel-optimizer/references/optimization-playbook.md)；需要重开结构或恢复任务时读 [架构探索与经验复用](skills/hygon-hip-kernel-optimizer/references/architecture-search-and-experience.md) |
 | 决定采什么、怎样解读 | [性能分析入口](skills/hygon-hip-kernel-optimizer/references/dcu_metrics_guide.md)；工具命令分别见 [XProf/XCompute](skills/hygon-hip-kernel-optimizer/references/xprof-xcompute-guide.md) 与 [hipprof](skills/hygon-hip-kernel-optimizer/references/hipprof-guide.md)，参数和产物不能互换 |
-| 评估空间、融合边界和流水机会 | [上限与融合](skills/hygon-hip-kernel-optimizer/references/performance-limits-and-fusion.md) 讲成本判断；[汇编分析](skills/hygon-hip-kernel-optimizer/references/assembly-guided-optimization.md) 讲实际流水及按需改写；[指令指南](skills/hygon-hip-kernel-optimizer/references/hcu-isa-guide.md) 负责精确 gfx 能力、产物与导出 |
+| 评估空间、融合边界和流水机会 | [上限与融合](skills/hygon-hip-kernel-optimizer/references/performance-limits-and-fusion.md) 讲成本判断；[汇编分析](skills/hygon-hip-kernel-optimizer/references/assembly-guided-optimization.md) 讲实际流水及按需改写；[指令指南](skills/hygon-hip-kernel-optimizer/references/hcu-isa-guide.md) 负责精确 gfx 能力、产物与导出，并按需联查新版用法与 data hazard（如少伯 v1.7），详细指令资料由知识库/原件维护 |
 | 查实验字段、哈希、恢复与脚本边界 | [实验接口与产物](skills/hygon-hip-kernel-optimizer/references/experiment-artifacts.md)；不把自动摘要当成已完成的分析 |
 | 捕获并复现 Inductor 调用 | Triton 的 [调查流程](skills/hygon-triton-kernel-optimizer/references/investigation_workflow.md)；通用分析规则仍引用共享文档 |
 | 整理交付结果 | [HIP 报告](skills/hygon-hip-kernel-optimizer/templates/iteration_report.md) 与 [Triton 报告](skills/hygon-triton-kernel-optimizer/references/report_template.md)；记录已做工作，不把模板项目变成必试路线 |
